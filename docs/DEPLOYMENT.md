@@ -1,6 +1,6 @@
 # Cloudflare deployment
 
-The `site-rebuild` branch uses Cloudflare Workers static assets. `wrangler.jsonc` publishes only `./dist`; do not override it with a command-line `--assets` argument.
+Production (`main`) uses Cloudflare Workers static assets. `wrangler.jsonc` publishes only `./dist`; do not override it with a command-line `--assets` argument. The site rebuild was published to `main` on 2026-10-20 (`7d52353`); the `site-rebuild` branch is historical and still holds one unmerged tooling commit (`010248c`, image self-hosting script, 2026-10-21).
 
 ## Build and deploy
 
@@ -9,7 +9,7 @@ The `site-rebuild` branch uses Cloudflare Workers static assets. `wrangler.jsonc
 - Preview deployment command: `npx wrangler preview`.
 - `previews: {}` in Wrangler configuration is required by the Workers Previews workflow.
 - `build.command` in `wrangler.jsonc` runs `npm run build:dist && node scripts/check-dist.js` before Wrangler uploads assets, including when an existing branch preview skips the dashboard build step.
-- Production remains on `main` with deployment command `npx wrangler deploy`. Its build command must be reviewed before merging the rebuild into production.
+- Production deploys from `main` with `npx wrangler deploy`; `build.command` builds and checks `dist/` first. Merging to `main` still needs Sean's approval.
 
 The preview build command is saved in the Cloudflare dashboard's Builds → Previews Base settings. Production settings were not changed. Preview branch builds are enabled, so pushing a branch can automatically build its preview. Previews are public by default; private previews require Cloudflare Access / Zero Trust setup.
 
