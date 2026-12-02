@@ -3,6 +3,7 @@
 This is the **public, production website repository**. These instructions apply to Claude, ChatGPT, Codex and other coding agents.
 
 ## Before changes
+0. Read [STATE.md](STATE.md) and `git log --oneline -10`; claim the work in STATE.md "Who has what" before editing. Update STATE.md when you change what is live or open.
 1. Read `README.md`, `docs/DEPLOYMENT.md`, `wrangler.jsonc`, relevant existing documentation, code, tests, and recent GitHub changes. Do not redo an investigation when a verified record exists.
 2. For cross-agent work, read the **private** `SeanEricKnight/christianity-apparently-ops` repository's `README.md`, `HANDOFF.md`, `CURRENT.md`, `DECISIONS.md`, and `CONTEXT.md` when access is granted. Its existing October 2026 coordination protocol remains authoritative for project handoffs.
 3. Consult existing Google Docs/Sheets for editorial research, channel guidance, audit reports and previously recorded verification before assuming information is missing. Treat source dates and verification scope seriously.
