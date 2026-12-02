@@ -1,5 +1,7 @@
 # Agent instructions — ChristianityApparently.com
 
+> **Keep token use to a minimum.** Read only what the task needs (search before opening big files), keep outputs short, no recaps or narration. Never trade away correctness, safety or required checks to save tokens.
+
 This is the **public, production website repository**. These instructions apply to Claude, ChatGPT, Codex and other coding agents.
 
 ## Before changes
