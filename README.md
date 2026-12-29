@@ -4,7 +4,7 @@ Static source for [christianityapparently.com](https://christianityapparently.co
 
 ## Questions
 
-The searchable library lives in `questions.html`. Each of the 54 questions also has its own generated page under `questions/`.
+The searchable library at `questions.html` and all 61 standalone question pages under `questions/` are generated from one file.
 
 The single source of question content is:
 
@@ -12,7 +12,7 @@ The single source of question content is:
 questions-data.json
 ```
 
-After editing that file, regenerate the standalone pages with:
+After editing that file, regenerate the library and the standalone pages with:
 
 ```bash
 node scripts/build-questions.js
@@ -20,16 +20,7 @@ node scripts/build-questions.js
 
 The generated pages include their own canonical URL, social metadata, Article structured data, and related-question links.
 
-When questions are added or removed, also update the searchable index and `sitemap.xml`.
-
-
-## Questions
-
-The searchable library at `questions.html` and all standalone question pages are generated from `questions-data.json`.
-
-Regenerate both with:
-
-`node scripts/build-questions.js`
+When questions are added or removed, also update `sitemap.xml`.
 
 ## Site shell and build (read before editing headers or question pages)
 
